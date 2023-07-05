@@ -4,9 +4,9 @@ Teeth whitening has gained significant popularity as people strive to achieve a 
 
 ![RVHR - 2023-07-05T105405 822](https://github.com/yourhealthysmile-AU/Teeth-Whitening-Dentist/assets/117283174/2a59df1d-a7c0-4965-a031-8c0be2873678)
 
-Factors Influencing the Frequency of Teeth Whitening Treatments
+## Factors Influencing the Frequency of Teeth Whitening Treatments
 
-## Several factors influence the frequency of teeth whitening treatments. These include:
+Several factors influence the frequency of teeth whitening treatments. These include:
 
 * Individual Habits: The frequency at which you consume stain-causing substances like coffee, tea, red wine, or tobacco can impact the longevity of teeth whitening results. If you regularly indulge in these habits, you may require more frequent teeth whitening treatments.
 
